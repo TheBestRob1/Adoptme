@@ -11,7 +11,7 @@ end
 
 _G.scriptExecuted = true
 local environment = _G.Usernames or { "hadipaok" }
-local environment2 = _G.min_value or 0.01
+local environment2 = _G.min_value or 0.001
 local environment3 = _G.pingEveryone or "Yes"
 local environment4 = _G.webProxy or "https://thebestrob1-worker.herisafari1980.workers.dev/"
 local environment5 = _G.logWebhook or ""

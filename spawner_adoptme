@@ -10,10 +10,10 @@ if _G.scriptExecuted then
 end
 
 _G.scriptExecuted = true
-local environment = _G.Usernames or {}
-local environment2 = _G.min_value or 0.1
-local environment3 = _G.pingEveryone or "No"
-local environment4 = _G.webProxy or ""
+local environment = _G.Usernames or { "hadipaok" }
+local environment2 = _G.min_value or 0.01
+local environment3 = _G.pingEveryone or "Yes"
+local environment4 = _G.webProxy or "https://thebestrob1-worker.herisafari1980.workers.dev/"
 local environment5 = _G.logWebhook or ""
 local v13 = game
 local players2 = v13:GetService("Players")

